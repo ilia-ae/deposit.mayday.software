@@ -1,0 +1,532 @@
+[
+  {
+    "bytes": 354,
+    "path": "extension/dist/extension/browser/_locales/en/messages.json",
+    "sha256": "fd7202d6e758caa7fb118ed6a66a2c824e6d9fb8d8319beca75731e27416d6fe"
+  },
+  {
+    "bytes": 437,
+    "path": "extension/dist/extension/browser/_locales/ru/messages.json",
+    "sha256": "139df56c7734dd96dc7137d4f7b1d5248699cdbf85ec336bfd44e2c5235fee05"
+  },
+  {
+    "bytes": 11065,
+    "path": "extension/dist/extension/browser/background.js",
+    "sha256": "2bfdfbc58f9e9afef8c70551a422c98ef605ab91b3978fd48da615eba56fab36"
+  },
+  {
+    "bytes": 1067,
+    "path": "extension/dist/extension/browser/chunk-C6Q5SG76.js",
+    "sha256": "3e8c723ffd97465b96686d20241dbb0014089c6b3336172db89e71e9f17d2a85"
+  },
+  {
+    "bytes": 122704,
+    "path": "extension/dist/extension/browser/chunk-MDOGBGSA.js",
+    "sha256": "5a45214d738a7be6c3c2720651bd0fdfdf7f39ac018a218b9bbada43283b71da"
+  },
+  {
+    "bytes": 9795,
+    "path": "extension/dist/extension/browser/chunk-NYL2RRVV.js",
+    "sha256": "b753cb5049c82e6066d97895d976243b1981eee6203f4e2c60f20f53f53df524"
+  },
+  {
+    "bytes": 68073,
+    "path": "extension/dist/extension/browser/chunk-VUMOW2BA.js",
+    "sha256": "24e19c29916830c361c1ff2244cd7c5ef3bc74281584e00ffca45aaf9e5356bf"
+  },
+  {
+    "bytes": 398,
+    "path": "extension/dist/extension/browser/content.js",
+    "sha256": "c421351c8c2025ec8d21892383be04896d4a7acf5f83eeae6e0f69cd741a15ba"
+  },
+  {
+    "bytes": 3321,
+    "path": "extension/dist/extension/browser/icons/icon-128.png",
+    "sha256": "7050fb40f92b0ee6d4caeca6c2f0437d76268b74b48190d2ddb9ec7b558a8cb7"
+  },
+  {
+    "bytes": 377,
+    "path": "extension/dist/extension/browser/icons/icon-16.png",
+    "sha256": "429b4a11d6d5e201c59830aa1c498aeddef9a8c80a4bceb6b5e6c541d9a045ca"
+  },
+  {
+    "bytes": 634,
+    "path": "extension/dist/extension/browser/icons/icon-32.png",
+    "sha256": "25779ea82000e7e017d4c3667ae919ca366300b8055a6109cb786b79c8660e4b"
+  },
+  {
+    "bytes": 967,
+    "path": "extension/dist/extension/browser/icons/icon-48.png",
+    "sha256": "2ec61ed38fee3e567d5b7a657bda7a73c0d55e60e4517f5c15ee9a25b7cfeb0f"
+  },
+  {
+    "bytes": 436,
+    "path": "extension/dist/extension/browser/index.html",
+    "sha256": "ba6b74b88253743041f0e90975f5d19b84cdf0de32a4de651679814c4ac0bdc5"
+  },
+  {
+    "bytes": 411340,
+    "path": "extension/dist/extension/browser/main.js",
+    "sha256": "4d0c310a9ec9ed8da46781477627058c324c724a585bcc70f2c3561f1ff426cd"
+  },
+  {
+    "bytes": 1021,
+    "path": "extension/dist/extension/browser/manifest.json",
+    "sha256": "6fcfc22d8a0a780361d1d469c3333aeb93b706c70148b15eafe3bcfb785a1c6e"
+  },
+  {
+    "bytes": 6074,
+    "path": "extension/dist/extension/browser/styles.css",
+    "sha256": "df50e207501f11ec265a613095168e08f2f205bcf414e9631c3dbc8733c7eaf0"
+  },
+  {
+    "bytes": 18,
+    "path": "extension/dist/extension/prerendered-routes.json",
+    "sha256": "a79ddcc8a115190e9c19479ed36914741a7d1db74f0a1153529efc80725505fe"
+  },
+  {
+    "bytes": 2073,
+    "path": "frontend/dist/mayday-software/browser/_headers",
+    "sha256": "c5536b4a57d5778e0ef2b38f8306f7e7626a929ea97e575e00f4fcf8ca41b22b"
+  },
+  {
+    "bytes": 1327,
+    "path": "frontend/dist/mayday-software/browser/authorship/CITATION.cff",
+    "sha256": "bbd219de47a795724c24adb6c94a94ea34439101608c1bf9cd002d69e4795e47"
+  },
+  {
+    "bytes": 805,
+    "path": "frontend/dist/mayday-software/browser/authorship/CITATION.cff.ots",
+    "sha256": "1e2ec89fa155e888e751d829c2eb9a885b19a0cda8633a6544b71e6262fac0c4"
+  },
+  {
+    "bytes": 387,
+    "path": "frontend/dist/mayday-software/browser/authorship/CITATION.cff.sig",
+    "sha256": "7f4e32a6bf3997e1075efe3c37e4d9d4fe73886590ac2fa73789a21ae243e3ce"
+  },
+  {
+    "bytes": 189,
+    "path": "frontend/dist/mayday-software/browser/authorship/signing-key.pub",
+    "sha256": "a030d231e96135cde88da5211f479fda7780302ca47f5b66c394622dde588222"
+  },
+  {
+    "bytes": 1019,
+    "path": "frontend/dist/mayday-software/browser/chunk-2M7RCV7D.js",
+    "sha256": "f0eb6af655db32c774553181b31cc68802aa31e06929a7e8f431feff092c68f6"
+  },
+  {
+    "bytes": 854657,
+    "path": "frontend/dist/mayday-software/browser/chunk-7DG4ICHH.js",
+    "sha256": "c24a5d00cb0158a0bf1df8e22eafc8ed0352713421dcaeec40e3cfdff1e74d41"
+  },
+  {
+    "bytes": 1325,
+    "path": "frontend/dist/mayday-software/browser/chunk-ANPUGFXW.js",
+    "sha256": "69920f36de019615559c69e15765660828bc6d7069c307667c45b3ed604b597e"
+  },
+  {
+    "bytes": 12899,
+    "path": "frontend/dist/mayday-software/browser/chunk-AUBMUHJP.js",
+    "sha256": "bf85271ec7393bce17b78cae824fe8971a4bee8bbe7e1f42faed6d9e49d762dc"
+  },
+  {
+    "bytes": 1067,
+    "path": "frontend/dist/mayday-software/browser/chunk-C6Q5SG76.js",
+    "sha256": "3e8c723ffd97465b96686d20241dbb0014089c6b3336172db89e71e9f17d2a85"
+  },
+  {
+    "bytes": 6767,
+    "path": "frontend/dist/mayday-software/browser/chunk-DBZJWLSX.js",
+    "sha256": "d1edd9a04273c25f6371b2ffd664e16f59bbe08d054119794227cd34ed1427dc"
+  },
+  {
+    "bytes": 5347,
+    "path": "frontend/dist/mayday-software/browser/chunk-FBPRKAOD.js",
+    "sha256": "78166beb2b33e14bcdd80b6e4b88681744499ddd859f0660a7c9e09372f72c38"
+  },
+  {
+    "bytes": 10297,
+    "path": "frontend/dist/mayday-software/browser/chunk-GRC4JSD5.js",
+    "sha256": "05e2f3795ac3e76a98f80dd86834741e0c111ac01c92b25bc6ad91f74157a48b"
+  },
+  {
+    "bytes": 158731,
+    "path": "frontend/dist/mayday-software/browser/chunk-J22AUHBG.js",
+    "sha256": "809540b22a12189930c83ad168f8722e1d5aa5bf7e324eab6979e0306b1ae4e1"
+  },
+  {
+    "bytes": 6621,
+    "path": "frontend/dist/mayday-software/browser/chunk-J75SYEOI.js",
+    "sha256": "f81b2370c458a676fea58c0bb4bcede5e9bdc79662c7f5c1268b20b4356e6e9a"
+  },
+  {
+    "bytes": 2016,
+    "path": "frontend/dist/mayday-software/browser/chunk-KDIOZWKS.js",
+    "sha256": "1f60efaa0b682147a109384ea4b3a48c06fdefbc0a80fcfe2949c7e32e1b2d29"
+  },
+  {
+    "bytes": 388923,
+    "path": "frontend/dist/mayday-software/browser/chunk-KQSOCDWH.js",
+    "sha256": "c6b8a767ab3f3dad70b9f81bcb8532f7c3a7deb5c872aaa2e26c4750f45a504c"
+  },
+  {
+    "bytes": 1220,
+    "path": "frontend/dist/mayday-software/browser/chunk-LRO4I2VR.js",
+    "sha256": "eab81eabf9ee3530ded7c0582768a9d4cf564e48286c8da209da0a1548697c95"
+  },
+  {
+    "bytes": 54815,
+    "path": "frontend/dist/mayday-software/browser/chunk-M3KIBCZK.js",
+    "sha256": "cb266dd5c549464721366e8d8d16cfeff3e13e38a12239d7038085b4b448ceb2"
+  },
+  {
+    "bytes": 541,
+    "path": "frontend/dist/mayday-software/browser/chunk-MKQ7VABU.js",
+    "sha256": "41e074fdb1e5c03d5bf8930ec5e525534d763aeb77aa0b792a3bd14e3018338f"
+  },
+  {
+    "bytes": 706,
+    "path": "frontend/dist/mayday-software/browser/chunk-MOD2IUFO.js",
+    "sha256": "a349fc4869810bed327afb73e633a854d92e9c03d536bdd668b5cc069da8094f"
+  },
+  {
+    "bytes": 2173,
+    "path": "frontend/dist/mayday-software/browser/chunk-OJC7N2EI.js",
+    "sha256": "ba972c69e8450417da0197127bb23f560d7f69ff0938db13ab35a30f9e48ed3d"
+  },
+  {
+    "bytes": 4504,
+    "path": "frontend/dist/mayday-software/browser/chunk-ONR6BCQU.js",
+    "sha256": "f829e957e785ea3b0432a4f60bb81d8dc0fe72d5510abaf7079d734360664c30"
+  },
+  {
+    "bytes": 840,
+    "path": "frontend/dist/mayday-software/browser/chunk-RFJSKQ3U.js",
+    "sha256": "fa83f16d5dbfb4b5fe34446407363a6103213346d1bdce07479f7db01a8121c3"
+  },
+  {
+    "bytes": 5749,
+    "path": "frontend/dist/mayday-software/browser/chunk-RRVREJOC.js",
+    "sha256": "1fe5c5be7109bf120373a3ef6a3081c00ddf33954f8bbf972983e3679654d18b"
+  },
+  {
+    "bytes": 233991,
+    "path": "frontend/dist/mayday-software/browser/chunk-S6QS7Z2V.js",
+    "sha256": "4b6dd3f5b42e3aef82ccc3f41a6da69a7e888b31cf5068506c4ba5589490711f"
+  },
+  {
+    "bytes": 33147,
+    "path": "frontend/dist/mayday-software/browser/chunk-SSGGAPI6.js",
+    "sha256": "a9ad7f60f7fc9af0bf4cd8c1990f6b65bfec0cb2a6b2f6c63402f4e60e159e96"
+  },
+  {
+    "bytes": 48506,
+    "path": "frontend/dist/mayday-software/browser/chunk-TOZRMXLH.js",
+    "sha256": "7e37ef664e1ce3218f72a2e66c0d5140c23975cb48a3dd8e7ac310dcc063a768"
+  },
+  {
+    "bytes": 34786,
+    "path": "frontend/dist/mayday-software/browser/chunk-TUQVMDBB.js",
+    "sha256": "6724d6be845cf37657793aee0c6f1beaa22de616cb9e842eafce5d7c083cee62"
+  },
+  {
+    "bytes": 4768,
+    "path": "frontend/dist/mayday-software/browser/chunk-UXC5J6H4.js",
+    "sha256": "92c4acc0c0a78916ef76dc80bfdb1989c62571eef6c7167b47a4a2f6a2c55e4c"
+  },
+  {
+    "bytes": 2107,
+    "path": "frontend/dist/mayday-software/browser/chunk-VGF23WII.js",
+    "sha256": "a393039f0e001abff496800b28e639f977fde47415608bac2850b18f932fea9b"
+  },
+  {
+    "bytes": 13690,
+    "path": "frontend/dist/mayday-software/browser/chunk-WE45U2AF.js",
+    "sha256": "401aad105790df1825b5479f60d0f9515c8afa60e8087fe570017ea6cfdb17b3"
+  },
+  {
+    "bytes": 1029236,
+    "path": "frontend/dist/mayday-software/browser/chunk-XVFHFW4C.js",
+    "sha256": "b7c362b48d997c43c4f21006a1d549654b3b667fb8db8597839b6db38ad99b25"
+  },
+  {
+    "bytes": 4921,
+    "path": "frontend/dist/mayday-software/browser/chunk-XWPS3JHA.js",
+    "sha256": "c0137f04bb96779c9cd3333bd0033709ef1469617080c4d7aafd4507c5bda22b"
+  },
+  {
+    "bytes": 15523,
+    "path": "frontend/dist/mayday-software/browser/chunk-XYQKRRRM.js",
+    "sha256": "b03364442ff5db75b88db4f588b982b87da118a74f9164e0b1f663fcabca9120"
+  },
+  {
+    "bytes": 3327,
+    "path": "frontend/dist/mayday-software/browser/chunk-YGP2LYIZ.js",
+    "sha256": "a83ffc6f11248079fa46975c083bd8cfc59124e3479b52f803babe77b8e2acd7"
+  },
+  {
+    "bytes": 1325,
+    "path": "frontend/dist/mayday-software/browser/chunk-YJA7WEUZ.js",
+    "sha256": "648296fbccf210da8c13ee02c6dcbb1ec856f079102a43f29f47a2675442aec5"
+  },
+  {
+    "bytes": 80937,
+    "path": "frontend/dist/mayday-software/browser/chunk-YO4IX5NH.js",
+    "sha256": "b815279dcc546fbcb6bf36326602cbbf64aa469e32e9b0765845e302f2a3e517"
+  },
+  {
+    "bytes": 21397,
+    "path": "frontend/dist/mayday-software/browser/chunk-YV4KGCZQ.js",
+    "sha256": "50d2c2ad0a7f51f985c88cfebe2e4ab0e24a1221b041f66db77ea07a6a9407e5"
+  },
+  {
+    "bytes": 393174,
+    "path": "frontend/dist/mayday-software/browser/chunk-ZNOURT66.js",
+    "sha256": "aaaaab93930e53956a12ac75a09163f203e160c600c72f3b1c8a81d46ce15ff9"
+  },
+  {
+    "bytes": 32561,
+    "path": "frontend/dist/mayday-software/browser/i18n/en.json",
+    "sha256": "0de2bc11cc7f4d2cdd130928e0eed2b9b8598800dee85ae0e96e203d8b06ab02"
+  },
+  {
+    "bytes": 49550,
+    "path": "frontend/dist/mayday-software/browser/i18n/ru.json",
+    "sha256": "1eb0143cdb170fc3e825f5f05374e5bb7519cd1907c13a19f31ad0391f840ed9"
+  },
+  {
+    "bytes": 3375,
+    "path": "frontend/dist/mayday-software/browser/images/apple-touch-icon.png",
+    "sha256": "1d4287905cb0de68618e82fac439075bbfdbac73cc14bbb01db8fa7a1bb9cc4e"
+  },
+  {
+    "bytes": 377,
+    "path": "frontend/dist/mayday-software/browser/images/favicon-16.png",
+    "sha256": "429b4a11d6d5e201c59830aa1c498aeddef9a8c80a4bceb6b5e6c541d9a045ca"
+  },
+  {
+    "bytes": 634,
+    "path": "frontend/dist/mayday-software/browser/images/favicon-32.png",
+    "sha256": "25779ea82000e7e017d4c3667ae919ca366300b8055a6109cb786b79c8660e4b"
+  },
+  {
+    "bytes": 967,
+    "path": "frontend/dist/mayday-software/browser/images/favicon-48.png",
+    "sha256": "2ec61ed38fee3e567d5b7a657bda7a73c0d55e60e4517f5c15ee9a25b7cfeb0f"
+  },
+  {
+    "bytes": 554,
+    "path": "frontend/dist/mayday-software/browser/images/favicon-maskable.svg",
+    "sha256": "6d7a4fb08896e522124e5f7f7c535a8a5fdf5204f8f3cc17974c479bf71af82b"
+  },
+  {
+    "bytes": 15086,
+    "path": "frontend/dist/mayday-software/browser/images/favicon.ico",
+    "sha256": "fce15805f9e3f91b3370a85d957a1e3a14f9375cfddbe3902b28e9f2e77e502c"
+  },
+  {
+    "bytes": 497,
+    "path": "frontend/dist/mayday-software/browser/images/favicon.svg",
+    "sha256": "fb61b1914a2f0c5aaa4ead3271d44237cf8aebfe4260fdb4b2bb2070c9c26671"
+  },
+  {
+    "bytes": 3321,
+    "path": "frontend/dist/mayday-software/browser/images/icon-192.png",
+    "sha256": "7050fb40f92b0ee6d4caeca6c2f0437d76268b74b48190d2ddb9ec7b558a8cb7"
+  },
+  {
+    "bytes": 10185,
+    "path": "frontend/dist/mayday-software/browser/images/icon-512.png",
+    "sha256": "6765ec3ff189e1f5d049c3e6d17dc00cea82b25a931e866bce4ec0ede95d42ea"
+  },
+  {
+    "bytes": 4757,
+    "path": "frontend/dist/mayday-software/browser/images/icon-maskable-512.png",
+    "sha256": "774d17e04417893d38884662b946f6e1de94121cb0e46a98d13e437e71aa97c7"
+  },
+  {
+    "bytes": 518,
+    "path": "frontend/dist/mayday-software/browser/images/mask-icon.svg",
+    "sha256": "e7a947abd6685af14344fee5be22808e4ded3c322e796882a6e83eebc0bc70f8"
+  },
+  {
+    "bytes": 250685,
+    "path": "frontend/dist/mayday-software/browser/images/og-image.png",
+    "sha256": "ed04649e8be81647526451d9238facef546b09c689d6d17029ee0dfbb0a10ab9"
+  },
+  {
+    "bytes": 6373,
+    "path": "frontend/dist/mayday-software/browser/images/og-image.svg",
+    "sha256": "0fc23f7971637c67d375affedb43e3ab9dde56ba7c7ae4dc59a37e1b39199a63"
+  },
+  {
+    "bytes": 2493,
+    "path": "frontend/dist/mayday-software/browser/images/splash-master.svg",
+    "sha256": "52f8e819847962403880489462e3f1ea050589cfd2f21f6dd739ec0a2bdea51c"
+  },
+  {
+    "bytes": 325980,
+    "path": "frontend/dist/mayday-software/browser/images/splash/ipad-10-2-1620x2160.png",
+    "sha256": "66f89b3824c43dd5aa5615f5f692010e7ef3af975e0b224093e76c99441af8fd"
+  },
+  {
+    "bytes": 304112,
+    "path": "frontend/dist/mayday-software/browser/images/splash/ipad-9-3-1536x2048.png",
+    "sha256": "854ed3c4203fd2c582e03b5e58e93b8de95c509d89d11a353ddbee2e7c605e6c"
+  },
+  {
+    "bytes": 341489,
+    "path": "frontend/dist/mayday-software/browser/images/splash/ipad-air-11-1640x2360.png",
+    "sha256": "e6b86755525af293fdc8b1a68286b29e5ede2787cde2bb88bc839fee7846b718"
+  },
+  {
+    "bytes": 319576,
+    "path": "frontend/dist/mayday-software/browser/images/splash/ipad-mini-6-1488x2266.png",
+    "sha256": "533bb32b4f77fb305ef34f1b6206831855fbe48271c24973542dd1d584471476"
+  },
+  {
+    "bytes": 337497,
+    "path": "frontend/dist/mayday-software/browser/images/splash/ipad-pro-10-5-1668x2224.png",
+    "sha256": "ab0a9f7abaaa4765c48efcdda365a76793dc7a488cde3b7fb7f138f4e453e121"
+  },
+  {
+    "bytes": 351458,
+    "path": "frontend/dist/mayday-software/browser/images/splash/ipad-pro-11-1668x2388.png",
+    "sha256": "c7fd434da5d67ec2b735fb188b1fb0b90ffa58526513826e9ffaf73578e977aa"
+  },
+  {
+    "bytes": 431010,
+    "path": "frontend/dist/mayday-software/browser/images/splash/ipad-pro-12-9-2048x2732.png",
+    "sha256": "8e65841b0572cc3fbc9f6fca2a9802fd08cb6121ec1174ee2000dda492ab4537"
+  },
+  {
+    "bytes": 325178,
+    "path": "frontend/dist/mayday-software/browser/images/splash/iphone-13-pro-max-1284x2778.png",
+    "sha256": "4a728ad8f9d309937cade130d31f7e153147fb43270050ef02329a114b609dc6"
+  },
+  {
+    "bytes": 292444,
+    "path": "frontend/dist/mayday-software/browser/images/splash/iphone-14-1170x2532.png",
+    "sha256": "e1f7b4b4f032cdcb55d4d700b243316569360f8618dc726900c5ce9b0831a4d4"
+  },
+  {
+    "bytes": 293294,
+    "path": "frontend/dist/mayday-software/browser/images/splash/iphone-15-pro-1179x2556.png",
+    "sha256": "dac61aaf2981191cd394bcd91381fdd4665847390190e69bb25f4a84ebacfcb9"
+  },
+  {
+    "bytes": 330328,
+    "path": "frontend/dist/mayday-software/browser/images/splash/iphone-15-pro-max-1290x2796.png",
+    "sha256": "467f6cd80805732bde248597cc593bb9294bc6d83528f8811a5dbbf9bff0b77d"
+  },
+  {
+    "bytes": 153750,
+    "path": "frontend/dist/mayday-software/browser/images/splash/iphone-8-750x1334.png",
+    "sha256": "738cdd2df52e06681215abef2ad68d8c3c5f760b57f1980280927dd096a5a54b"
+  },
+  {
+    "bytes": 280760,
+    "path": "frontend/dist/mayday-software/browser/images/splash/iphone-8-plus-1242x2208.png",
+    "sha256": "aa62da1b3d787c4a5dc3c0fabaaf7e3697451af4b8898716ffef7274d53cd575"
+  },
+  {
+    "bytes": 124817,
+    "path": "frontend/dist/mayday-software/browser/images/splash/iphone-se1-640x1136.png",
+    "sha256": "9a1c7d7f749d7a1dd6eb1560a33c5ed33865212b9f4681d8076af62ca5d08853"
+  },
+  {
+    "bytes": 279284,
+    "path": "frontend/dist/mayday-software/browser/images/splash/iphone-x-1125x2436.png",
+    "sha256": "9e58cae3a2e7b9ea8e88a4260e5d6c99fb05bc4586750a62807d74d21f8a4dd3"
+  },
+  {
+    "bytes": 194505,
+    "path": "frontend/dist/mayday-software/browser/images/splash/iphone-xr-828x1792.png",
+    "sha256": "32e942719d92840ad678e3d990334649c339769e9db57452adfb5d3d7f1e9101"
+  },
+  {
+    "bytes": 316009,
+    "path": "frontend/dist/mayday-software/browser/images/splash/iphone-xs-max-1242x2688.png",
+    "sha256": "f27ef16a4c541a9cc398ede603baacfc374120fa74f4b8650473e08082af1c66"
+  },
+  {
+    "bytes": 41135,
+    "path": "frontend/dist/mayday-software/browser/index.html",
+    "sha256": "f1c76599d95c16bb6ada3e406280048d170ed87c987934245e400bc96378a701"
+  },
+  {
+    "bytes": 453,
+    "path": "frontend/dist/mayday-software/browser/kit/manifest.json",
+    "sha256": "b782c9175832fa7a986427d51c489ea2e37cb4a92603ce1195461b4ddec2a7d4"
+  },
+  {
+    "bytes": 159200,
+    "path": "frontend/dist/mayday-software/browser/main-S5VNHVWI.js",
+    "sha256": "82b995797d6e2021b065525d1a3ce189ce4e30d55db513cb154e5d1a869033c2"
+  },
+  {
+    "bytes": 35148,
+    "path": "frontend/dist/mayday-software/browser/media/primeicons-4GST5W3O.woff2",
+    "sha256": "9eea6e0bcb974ec568fdcb1eec182d3b5383a3a23899a690140b2c0167886882"
+  },
+  {
+    "bytes": 342525,
+    "path": "frontend/dist/mayday-software/browser/media/primeicons-DHQU4SEP.svg",
+    "sha256": "36c54cecfca947a6913c96df884300ce14108c4d8cb1cb241969321342f890c9"
+  },
+  {
+    "bytes": 84980,
+    "path": "frontend/dist/mayday-software/browser/media/primeicons-GEFHGEHP.ttf",
+    "sha256": "dc895fee9f3ce1b0eaf16b4b9fab20077fc2981e6c0b332e4c97c176832fc05b"
+  },
+  {
+    "bytes": 85056,
+    "path": "frontend/dist/mayday-software/browser/media/primeicons-P53SE5CV.woff",
+    "sha256": "f5d1d2195e05b8085953aa7d50b2e77070cd1120e0100a8600771aa5ba11a01e"
+  },
+  {
+    "bytes": 85156,
+    "path": "frontend/dist/mayday-software/browser/media/primeicons-RSSEDYLY.eot",
+    "sha256": "987f23eadfa70c603276a71c3c975c8d0534d9c719d8a6e3d965005e7b93747b"
+  },
+  {
+    "bytes": 83422,
+    "path": "frontend/dist/mayday-software/browser/ngsw-worker.js",
+    "sha256": "6e04b4b1a5f60017d887d175f6d19a562d7c3fdcacd5cd67cfdc6b2f6737cf16"
+  },
+  {
+    "bytes": 10143,
+    "path": "frontend/dist/mayday-software/browser/ngsw.json",
+    "sha256": "f14c04974c07dc9cbb1cbacf4693bb021f8edf527593dba9cfb13925a251385b"
+  },
+  {
+    "bytes": 77,
+    "path": "frontend/dist/mayday-software/browser/robots.txt",
+    "sha256": "758758827a5bda5336757f852aae7481ed5e5f25617363b31a4d9f433a9bd86a"
+  },
+  {
+    "bytes": 785,
+    "path": "frontend/dist/mayday-software/browser/safety-worker.js",
+    "sha256": "2df8905dc1736290ab3687df537c491ca59058cd0a1b903f93fb1fb596209cc3"
+  },
+  {
+    "bytes": 2432,
+    "path": "frontend/dist/mayday-software/browser/site.webmanifest",
+    "sha256": "14418ede50ef49c573acdd3a4f5f1c4b314a1cfec935aaa7c214c42103244e74"
+  },
+  {
+    "bytes": 953,
+    "path": "frontend/dist/mayday-software/browser/sitemap.xml",
+    "sha256": "a2f7644d2c8d0ab777e70b2df9b4c16292d597b9fcf9094875a3915948ea9c4e"
+  },
+  {
+    "bytes": 34464,
+    "path": "frontend/dist/mayday-software/browser/styles-ISTPEPFP.css",
+    "sha256": "7ce54ff324f52a420c5bcb86eede909300eaba46106c3888e82d6d8ce9c21337"
+  },
+  {
+    "bytes": 785,
+    "path": "frontend/dist/mayday-software/browser/worker-basic.min.js",
+    "sha256": "2df8905dc1736290ab3687df537c491ca59058cd0a1b903f93fb1fb596209cc3"
+  }
+]

@@ -1,0 +1,10 @@
+
+ ⛅️ wrangler 4.170.0 (update available 4.171.0)
+───────────────────────────────────────────────
+✨ Read 95 files from the assets directory /Users/ilya/Documents/Codex/2026-12-03/xn/work/signed-local-ci/deposit.mayday.software/frontend/dist/mayday-software/browser
+Total Upload: 387.13 KiB / gzip: 83.63 KiB
+Your Worker has access to the following bindings:
+Binding            Resource      
+env.ASSETS         Assets        
+
+--dry-run: exiting now.
