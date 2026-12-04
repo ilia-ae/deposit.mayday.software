@@ -14,6 +14,16 @@ from ci_attestation import API, CHECK, require, sha
 IMAGE = 'local-ci-signature-verifier:2.338.2'
 
 
+def matches_result(check, workflow, evidence):
+    # GitHub rewrites details_url for checks created by the Actions application.
+    # Bind the result to the exact run ID in its verifier-written summary instead.
+    summary = check.get('output', {}).get('summary') or ''
+    return (check.get('external_id') == evidence
+        and check.get('app', {}).get('slug') == 'github-actions'
+        and check.get('status') == 'completed'
+        and re.search(r'^Workflow run: ' + str(workflow['id']) + r'$', summary, re.MULTILINE) is not None)
+
+
 def verify(repository, source, evidence, output):
     sha(source); sha(evidence)
     require(os.environ.get('GITHUB_ACTIONS') != 'true', 'Start the verifier from the local publisher only')
@@ -54,10 +64,7 @@ def verify(repository, source, evidence, output):
                 if own and own[0]['status'] == 'completed':
                     workflow = own[0]
                     checks = api('commits/' + source + '/check-runs?check_name=local-ci%2Fverified&filter=all')['check_runs']
-                    match = [check for check in checks if check.get('external_id') == evidence
-                        and check.get('app', {}).get('slug') == 'github-actions'
-                        and check.get('details_url') == workflow['html_url']
-                        and check.get('status') == 'completed']
+                    match = [check for check in checks if matches_result(check, workflow, evidence)]
                     require(workflow['conclusion'] == 'success' and len(match) == 1
                             and match[0]['conclusion'] == 'success', 'GitHub rejected the signed local CI evidence')
                     result = {'repository': repository, 'source': source, 'evidence': evidence,

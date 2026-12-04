@@ -6,12 +6,15 @@ import datetime as dt
 import importlib.util
 from pathlib import Path
 import subprocess
+import sys
 import tempfile
 import unittest
 
 spec = importlib.util.spec_from_file_location('site_ci_verifier', Path(__file__).with_name('ci_attestation.py'))
 V = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(V)
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from ci_verifier_runner import matches_result
 
 
 class EvidenceTests(unittest.TestCase):
@@ -167,6 +170,16 @@ class EvidenceTests(unittest.TestCase):
         with self.assertRaises(ValueError): V.load_json(b'{"schema":1,"schema":1}')
         blob = {'sha': '1' * 40, 'encoding': 'base64', 'content': base64.b64encode(b'wrong').decode()}
         with self.assertRaises(ValueError): V.decode_blob(blob, '1' * 40)
+
+    def test_check_identity_survives_github_url_rewriting(self):
+        workflow = {'id': 123, 'html_url': 'https://github.com/owner/repo/actions/runs/123'}
+        check = {'external_id': self.evidence_sha, 'app': {'slug': 'github-actions'},
+                 'status': 'completed', 'details_url': 'https://github.com/owner/repo/runs/456',
+                 'output': {'summary': 'Verified\n\nWorkflow run: 123'}}
+        self.assertTrue(matches_result(check, workflow, self.evidence_sha))
+        for changed in [{'external_id': '9' * 40}, {'app': {'slug': 'another-app'}},
+                        {'status': 'in_progress'}, {'output': {'summary': 'Workflow run: 1234'}}]:
+            self.assertFalse(matches_result(check | changed, workflow, self.evidence_sha))
 
 
 if __name__ == '__main__':
