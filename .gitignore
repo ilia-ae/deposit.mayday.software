@@ -37,3 +37,7 @@ npm-debug.log*
 
 # site-kit generated manifest (prebuild artifact)
 frontend/public/kit/
+
+# Private local CI output and Python cache
+.local-ci-dry-run/
+__pycache__/

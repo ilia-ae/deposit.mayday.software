@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "repository": "ilia-ae/deposit.mayday.software",
+  "steps": [
+    {
+      "id": "verifier-regressions",
+      "cwd": ".",
+      "command": [
+        "python3",
+        "-I",
+        "scripts/test_ci_attestation.py"
+      ],
+      "timeout": 60
+    },
+    {
+      "id": "root-dependencies",
+      "cwd": ".",
+      "command": [
+        "npm",
+        "ci",
+        "--prefer-offline",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "timeout": 600
+    },
+    {
+      "id": "frontend-dependencies",
+      "cwd": "frontend",
+      "command": [
+        "npm",
+        "ci",
+        "--prefer-offline",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "timeout": 600
+    },
+    {
+      "id": "frontend-lint",
+      "cwd": "frontend",
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "timeout": 600
+    },
+    {
+      "id": "production-build",
+      "cwd": "frontend",
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "timeout": 600
+    },
+    {
+      "id": "extension-dependencies",
+      "cwd": "extension",
+      "command": [
+        "npm",
+        "ci",
+        "--prefer-offline",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "timeout": 600
+    },
+    {
+      "id": "extension-unit",
+      "cwd": "extension",
+      "command": [
+        "npm",
+        "run",
+        "test:ci"
+      ],
+      "timeout": 600
+    },
+    {
+      "id": "extension-build",
+      "cwd": "extension",
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "timeout": 600
+    },
+    {
+      "id": "worker-dry-run",
+      "cwd": ".",
+      "command": [
+        "npx",
+        "--yes",
+        "--package",
+        "wrangler@4.170.0",
+        "wrangler",
+        "deploy",
+        "--dry-run",
+        "--outdir",
+        ".local-ci-dry-run"
+      ],
+      "timeout": 600
+    }
+  ],
+  "artifacts": [
+    "frontend/dist/mayday-software/browser",
+    "extension/dist"
+  ]
+}

@@ -118,7 +118,7 @@ Build output sizes (production):
 - i18n: EN and RU via `@ngx-translate`.
 - Worker: no user file storage; relay-only model for timestamp requests.
 - Deploy: single Cloudflare Workers deployment from repository root.
-- CI: GitHub Actions — lint, build (frontend + extension + worker), see [.github/workflows/ci.yml](.github/workflows/ci.yml).
+- CI: mandatory project checks run locally; GitHub verifies their signed evidence. See [local CI](docs/LOCAL_CI.md).
 
 ## Local development
 
@@ -233,3 +233,7 @@ npm run deploy
 - Позиционирование: дополнительный слой доказательств, а не замена государственной регистрации.
 - Архитектура: Angular SPA + Cloudflare Worker relay + браузерное расширение (Chrome/Firefox) без хранения пользовательских файлов.
 - Подробности по правовым аспектам СНГ: [docs/RESEARCH_CIS.md](docs/RESEARCH_CIS.md).
+
+## Local CI and publication
+
+Run project checks locally and publish their signed report before promoting `main`. GitHub verifies evidence in a one-job local executor; Cloudflare retains native site publication. See [the commands and trust policy](docs/LOCAL_CI.md).
