@@ -1,0 +1,23 @@
+
+> mayday-extension@0.1.0 build
+> ng build --configuration production && node scripts/build.mjs
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names            |  Raw size | Estimated transfer size
+main.js             | main             | 411.34 kB |                80.78 kB
+chunk-MDOGBGSA.js   | -                | 122.70 kB |                36.99 kB
+styles.css          | styles           |   6.07 kB |                 1.48 kB
+chunk-C6Q5SG76.js   | -                |   1.07 kB |               468 bytes
+
+                    | Initial total    | 541.18 kB |               119.71 kB
+
+Lazy chunk files    | Names            |  Raw size | Estimated transfer size
+chunk-VUMOW2BA.js   | browser          |  68.07 kB |                17.93 kB
+chunk-NYL2RRVV.js   | browser-polyfill |   9.79 kB |                 2.49 kB
+
+Application bundle generation complete. [2.009 seconds] - 2026-12-04T04:43:48.549Z
+
+Output location: /Users/ilya/Documents/Codex/2026-12-03/xn/work/signed-local-ci/deposit.mayday.software/extension/dist/extension
+
+Extension built for Chrome → /Users/ilya/Documents/Codex/2026-12-03/xn/work/signed-local-ci/deposit.mayday.software/extension/dist/extension/browser

@@ -1,0 +1,20 @@
+test_altered_and_missing_logs_are_rejected (__main__.EvidenceTests.test_altered_and_missing_logs_are_rejected) ... ok
+test_artifact_manifest_change_and_path_traversal_are_rejected (__main__.EvidenceTests.test_artifact_manifest_change_and_path_traversal_are_rejected) ... ok
+test_changed_policy_cannot_weaken_the_pinned_policy (__main__.EvidenceTests.test_changed_policy_cannot_weaken_the_pinned_policy) ... ok
+test_complete_signed_report_is_accepted (__main__.EvidenceTests.test_complete_signed_report_is_accepted) ... ok
+test_divergent_source_extra_files_and_symlinks_are_rejected (__main__.EvidenceTests.test_divergent_source_extra_files_and_symlinks_are_rejected) ... ok
+test_duplicate_json_keys_and_corrupt_git_blobs_are_rejected (__main__.EvidenceTests.test_duplicate_json_keys_and_corrupt_git_blobs_are_rejected) ... ok
+test_failed_timeout_and_boolean_exit_codes_are_rejected (__main__.EvidenceTests.test_failed_timeout_and_boolean_exit_codes_are_rejected) ... ok
+test_forged_signature_payload_and_tree_metadata_are_rejected (__main__.EvidenceTests.test_forged_signature_payload_and_tree_metadata_are_rejected) ... ok
+test_missing_duplicate_and_reordered_checks_are_rejected (__main__.EvidenceTests.test_missing_duplicate_and_reordered_checks_are_rejected) ... ok
+test_source_replay_is_rejected (__main__.EvidenceTests.test_source_replay_is_rejected) ... ok
+test_stale_future_and_dirty_evidence_are_rejected (__main__.EvidenceTests.test_stale_future_and_dirty_evidence_are_rejected) ... ok
+test_substituted_command_is_rejected (__main__.EvidenceTests.test_substituted_command_is_rejected) ... ok
+test_tree_and_repository_replay_are_rejected (__main__.EvidenceTests.test_tree_and_repository_replay_are_rejected) ... ok
+test_unsigned_and_wrong_parent_evidence_are_rejected (__main__.EvidenceTests.test_unsigned_and_wrong_parent_evidence_are_rejected) ... ok
+test_untrusted_signer_is_rejected_even_if_github_says_verified (__main__.EvidenceTests.test_untrusted_signer_is_rejected_even_if_github_says_verified) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.279s
+
+OK

@@ -1,0 +1,162 @@
+{
+  "artifacts_sha256": "f1ac3cf867ecce12c22fb93388d2c4b6b5e7c6cc3fad4b43c6f6f523d2335d58",
+  "clean": true,
+  "finished_at": "2026-12-04T04:44:07.545807+00:00",
+  "host": {
+    "machine": "arm64",
+    "release": "27.2.0",
+    "system": "Darwin"
+  },
+  "policy_sha256": "6dceef6fdccc4d4d47e4963e7110c5716d02a4ee941f6ec4cb22640dc1cad37e",
+  "repository": "ilia-ae/deposit.mayday.software",
+  "schema": 1,
+  "source": "f268c14c0b7b15ff66897da959253d0c3af62fc7",
+  "started_at": "2026-12-04T04:43:14.895875+00:00",
+  "steps": [
+    {
+      "command": [
+        "python3",
+        "-I",
+        "scripts/test_ci_attestation.py"
+      ],
+      "cwd": ".",
+      "duration_ms": 380,
+      "id": "verifier-regressions",
+      "log_bytes": 2119,
+      "log_sha256": "6350304f2dccbc1c0c13e477a4e784ce058ddec1f2f2148d0bb463f2f31035d9",
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "command": [
+        "npm",
+        "ci",
+        "--prefer-offline",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "cwd": ".",
+      "duration_ms": 3463,
+      "id": "root-dependencies",
+      "log_bytes": 790,
+      "log_sha256": "12c1be8ae0f04032b547a270dea9e1db67e070513dd41b12114038e2112c0ac8",
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "command": [
+        "npm",
+        "ci",
+        "--prefer-offline",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "cwd": "frontend",
+      "duration_ms": 4964,
+      "id": "frontend-dependencies",
+      "log_bytes": 1283,
+      "log_sha256": "cf2c660f066ae33c3de6fdf89b3456bbb3153633cdba5a3bcb76adf3e2deb71a",
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "cwd": "frontend",
+      "duration_ms": 1802,
+      "id": "frontend-lint",
+      "log_bytes": 97,
+      "log_sha256": "4ce97a4b25293982ffe5e4623e9b61bf2ccef543d17b18301d34130f3a2c7956",
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "cwd": "frontend",
+      "duration_ms": 5230,
+      "id": "production-build",
+      "log_bytes": 4197,
+      "log_sha256": "b6a91b9a97eea1cf530cba5c8c23c14b5c9f13dc4b6532e16421d17720db2b84",
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "command": [
+        "npm",
+        "ci",
+        "--prefer-offline",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "cwd": "extension",
+      "duration_ms": 4225,
+      "id": "extension-dependencies",
+      "log_bytes": 1778,
+      "log_sha256": "749c79c266c39b0adc18ffa4efd3bd6b54875217ba4cf123d8d14bd72cba22aa",
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "test:ci"
+      ],
+      "cwd": "extension",
+      "duration_ms": 11016,
+      "id": "extension-unit",
+      "log_bytes": 20543,
+      "log_sha256": "6d8cb1fbe9f1ac0ae82594b1bbc8cc0820f8581b2c0a964157a1ac3cc677f1a7",
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "cwd": "extension",
+      "duration_ms": 2713,
+      "id": "extension-build",
+      "log_bytes": 1190,
+      "log_sha256": "10f53ad52a5204357778f695e50e36412eae87fad0a45a98de175ffa27eaf2b9",
+      "returncode": 0,
+      "status": "passed"
+    },
+    {
+      "command": [
+        "npx",
+        "--yes",
+        "--package",
+        "wrangler@4.170.0",
+        "wrangler",
+        "deploy",
+        "--dry-run",
+        "--outdir",
+        ".local-ci-dry-run"
+      ],
+      "cwd": ".",
+      "duration_ms": 18836,
+      "id": "worker-dry-run",
+      "log_bytes": 643,
+      "log_sha256": "ee02d14702141a7857499d2d04d911fd05ea1bce6cb7facca3b29a854615abad",
+      "returncode": 0,
+      "status": "passed"
+    }
+  ],
+  "tools": {
+    "git": "git version 2.54.0 (Apple Git-157)",
+    "node": "v24.22.1",
+    "npm": "11.19.1",
+    "python": "Python 3.14.4"
+  },
+  "tree": "b9fd78e59368e5e5a77e904f10833b9076683662"
+}
